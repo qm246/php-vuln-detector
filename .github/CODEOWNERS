@@ -11,8 +11,8 @@
 /src/php_vuln_detector/keypoint/    @qm246
 
 # Trục B (Ngô Ngọc): Mô-đun S (bỏ comment và thay handle khi B vào repo)
-# /src/php_vuln_detector/slicer/    @<ngoc-github>
+# /src/php_vuln_detector/slicer/    @ngongocc
 
 # Trục C (Thế Tài): Mô-đun E & CLI (bỏ comment và thay handle khi C vào repo)
-# /src/php_vuln_detector/ml/        @<tai-github>
-# /src/php_vuln_detector/cli/       @<tai-github>
+# /src/php_vuln_detector/ml/        @thetai486
+# /src/php_vuln_detector/cli/       @thetai486
