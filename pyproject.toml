@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "php-vuln-detector"
+version = "0.1.0"
+description = "NCKH: He thong phat hien lo hong bao mat tren web PHP (Static Analysis + BLSTM)"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "pyyaml",
+]
+
+[project.optional-dependencies]
+parser = [
+    "tree-sitter",
+    "tree-sitter-php",
+]
+ml = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "gensim",
+    "torch",
+]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

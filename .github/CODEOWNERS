@@ -1,0 +1,18 @@
+# Quy ước sở hữu & duyệt bắt buộc theo Mục 2.3 (Plan v3.4)
+# Sau khi Ngô Ngọc và Thế Tài chấp nhận lời mời Collaborator, cập nhật handle GitHub thật
+# thay cho phần ghi chú bên dưới (mọi thay đổi ở contracts/ và test_cases/ cần 3/3 đồng ý).
+
+# Hợp đồng dữ liệu và bộ ca chuẩn (sau khi có handle của B và C, thêm: @<ngoc-github> @<tai-github>)
+/contracts/                         @qm246
+/test_cases/                        @qm246
+
+# Trục A (Q.Minh): Rules & Mô-đun K
+/rules/                             @qm246
+/src/php_vuln_detector/keypoint/    @qm246
+
+# Trục B (Ngô Ngọc): Mô-đun S (bỏ comment và thay handle khi B vào repo)
+# /src/php_vuln_detector/slicer/    @<ngoc-github>
+
+# Trục C (Thế Tài): Mô-đun E & CLI (bỏ comment và thay handle khi C vào repo)
+# /src/php_vuln_detector/ml/        @<tai-github>
+# /src/php_vuln_detector/cli/       @<tai-github>

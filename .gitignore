@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Data, intermediate artifacts, and trained models (do not commit SARD raw data or weights)
+data/raw/
+data/interim/
+data/processed/
+data/*.zip
+data/*.tar.gz
+data/*.jsonl
+data/*.csv
+data/*.parquet
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.model
+*.pkl
+*.joblib
+*.npy
+*.npz
+outputs/
+reports/
